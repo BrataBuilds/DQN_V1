@@ -10,3 +10,16 @@ cartpole1:
   discount_factor_g: 0.99
   stop: 100000
   fcl: 10
+
+flappybird_1:
+  env_id: FlappyBird-v0
+  replay_memmory_size: 100000    
+  batch_size: 128                
+  epsilon_init: 1.0
+  epsilon_decay: 0.99995         # EXTREMELY slow decay
+  epsilon_min: 0.01              
+  network_sync_rate: 5000        
+  learning_rate: 0.00025        
+  discount_factor_g: 0.99
+  stop: 10000               
+  fcl: 256                      
