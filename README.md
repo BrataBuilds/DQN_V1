@@ -4,7 +4,7 @@
 For a long time I wanted to make a RL based project and I decided to start small and work with a simple DQN that can play flappy bird. I would like to thank [Johnny Code](https://youtube.com/playlist?list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi&si=y8V6JFlbmDJj_SF2) for his amazing tutorial. Environment was acquired from [Gynasium](https://github.com/markub3327/flappy-bird-gymnasium). I am quite happy with how it turned out, after using a DDQN configuration, I ran for it about 20 mins for around 8000 episodes and the model was easily able to clear over 200 levels (as by a max score).
 
 <p align="center">
-  <img src="gameplay.gif" width="250" height="400" alt="Gameplay preview">
+  <img src="./runs/gameplay.gif" width="250" height="400" alt="Gameplay preview">
 </p>
 
 ## 2. Setup 
